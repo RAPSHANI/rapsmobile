@@ -1,0 +1,36 @@
+name: villa_catalog_dieng
+description: "A Flutter-based Dieng villa catalog with partner uploader"
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.17.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.5
+  cloud_firestore: ^3.5.0
+  firebase_core: ^1.24.0
+  firebase_storage: ^10.3.9
+  provider: ^6.0.5
+  intl: ^0.18.1
+  cached_network_image: ^3.2.3
+  transparent_image: ^2.0.1
+  just_audio: ^0.9.34
+  video_player: ^2.6.1
+  youtube_player_flutter: ^8.1.2
+  file_picker: ^5.3.2
+  image_picker: ^0.8.7+4
+  uuid: ^3.0.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/audio/
