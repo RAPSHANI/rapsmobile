@@ -1,0 +1,4 @@
+Place your images here.
+
+This folder is for static assets like placeholder images.
+The app will load images from Firebase Storage during runtime.
