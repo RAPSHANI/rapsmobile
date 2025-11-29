@@ -1,0 +1,61 @@
+name: dieng_villa_catalog
+description: Aplikasi katalog villa di Dieng dengan Firebase
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.17.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase - versi lama kompatibel FlutLab (tanpa BOM)
+  firebase_core: ^1.24.0
+  cloud_firestore: ^3.5.1
+  firebase_storage: ^10.3.11
+  
+  # UI Components
+  cupertino_icons: ^1.0.5
+  cached_network_image: ^3.2.3
+  
+  # Media Players
+  audioplayers: ^1.1.1
+  video_player: ^2.4.10
+  youtube_player_flutter: ^8.1.2
+  
+  # File Picker untuk upload
+  file_picker: ^5.2.5
+  
+  # Image Picker
+  image_picker: ^0.8.6+1
+  
+  # Utils
+  path: ^1.8.2
+  intl: ^0.17.0
+  url_launcher: ^6.1.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
