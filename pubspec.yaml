@@ -1,0 +1,45 @@
+name: dieng_villa_catalog
+description: Aplikasi Katalog Villa Dieng dengan Firebase
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.12.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Firebase dependencies (versi lama kompatibel dengan FlutLab)
+  firebase_core: ^1.24.0
+  cloud_firestore: ^3.5.1
+  firebase_storage: ^10.3.11
+  
+  # UI dan Media
+  image_picker: ^0.8.6
+  file_picker: ^5.2.5
+  cached_network_image: ^3.2.3
+  
+  # Video player
+  video_player: ^2.4.10
+  chewie: ^1.4.0
+  youtube_player_flutter: ^8.1.2
+  
+  # Audio player
+  audioplayers: ^3.0.1
+  
+  # Utilities
+  path: ^1.8.2
+  intl: ^0.17.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
